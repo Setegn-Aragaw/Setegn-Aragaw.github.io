@@ -560,7 +560,7 @@ footer .wrap { justify-content: space-between; padding-block: 1.45rem; border-to
 .packing-art .pk-label rect { fill: var(--surface); opacity: .92; }
 .pk-ink { stroke: var(--pk-ink); } .pk-ink-fill { fill: var(--pk-ink); } .pk-dash { stroke: var(--pk-dash); }
 .pk-cellbg { fill: var(--pk-cellbg); }
-.pk-ghost { opacity: .32; }
+.pk-ghost { opacity: 1; }
 
 .pk-m1 { animation: pk-m1 12s ease-in-out infinite; }
 .pk-m2 { animation: pk-m2 12s ease-in-out infinite; }
@@ -572,7 +572,7 @@ footer .wrap { justify-content: space-between; padding-block: 1.45rem; border-to
 @keyframes pk-m1 { 0% { transform: translateX(170px); opacity: 0; } 9%, 88% { transform: none; opacity: 1; } 96%, 100% { transform: none; opacity: 0; } }
 @keyframes pk-m2 { 0%, 7% { transform: translateX(170px); opacity: 0; } 16%, 88% { transform: none; opacity: 1; } 96%, 100% { transform: none; opacity: 0; } }
 @keyframes pk-m3 { 0%, 14% { transform: translateX(170px); opacity: 0; } 23%, 88% { transform: none; opacity: 1; } 96%, 100% { transform: none; opacity: 0; } }
-@keyframes pk-ghost { 0%, 20% { opacity: 0; } 28%, 88% { opacity: .32; } 96%, 100% { opacity: 0; } }
+@keyframes pk-ghost { 0%, 20% { opacity: 0; } 28%, 88% { opacity: 1; } 96%, 100% { opacity: 0; } }
 @keyframes pk-cell { 0%, 24% { opacity: 0; } 32%, 88% { opacity: 1; } 96%, 100% { opacity: 0; } }
 @keyframes pk-glow {
   0%, 28% { opacity: 0; transform: scale(.6); }
