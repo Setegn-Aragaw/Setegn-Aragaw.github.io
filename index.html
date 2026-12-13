@@ -67,7 +67,7 @@
         <div class="intro">
           <h1 id="name">Setegn Geta Aragaw</h1>
           <p class="job-title">Materials Scientist &amp; Engineer</p>
-          <p class="profile">At Monash University, I use synchrotron X-rays and Python to study how molecules pack in organic semiconductor films. My industry experience spans cement testing, quality control and process analysis.</p>
+          <p class="profile">At Monash University, I use synchrotron X-rays and spectroscopy, with automated data reduction and analysis, to study how molecules pack in organic semiconductor films. My industry experience spans cement testing, quality control and process analysis.</p>
           <ul class="facts" aria-label="Location and work rights">
             <li><svg class="icon" aria-hidden="true"><use href="#pin-icon"/></svg>Melbourne, Australia</li>
             <li><svg class="icon" aria-hidden="true"><use href="#check-icon"/></svg>Full Australian work rights</li>
@@ -193,7 +193,9 @@
             </div>
           </article>
           <article class="role">
-            <div class="period">Oct 2017 – Feb 2018</div>
+            <div class="period">Oct 2017 – Feb 2018
+              <div class="logo-row"><a class="org-logo" href="https://www.derbacement.com" target="_blank" rel="noopener noreferrer" aria-label="DERBA MIDROC Cement website"><img src="assets/logos/derba.png" alt="DERBA MIDROC Cement logo" width="94" height="31"></a></div>
+            </div>
             <div>
               <h3>Industrial Intern, Quality Control and Process</h3>
               <p class="org">DERBA MIDROC Cement Factory P.L.C. <span>Derba, Ethiopia</span></p>
@@ -208,7 +210,9 @@
           <summary><span>Teaching, leadership and AI evaluation</span><span class="expand" aria-hidden="true"></span></summary>
           <div class="roles">
             <article class="role">
-              <div class="period">2024 – Present</div>
+              <div class="period">2024 – Present
+                <div class="logo-row"><a class="org-logo" href="https://outlier.ai" target="_blank" rel="noopener noreferrer" aria-label="Outlier website"><img src="assets/logos/outlier.svg" alt="Outlier logo" width="82" height="21"></a></div>
+              </div>
               <div>
                 <h3>AI Trainer and LLM Evaluator, STEM</h3>
                 <p class="org">Outlier <span>Remote contract</span></p>
@@ -216,7 +220,9 @@
               </div>
             </article>
             <article class="role">
-              <div class="period">2023 – Present</div>
+              <div class="period">2023 – Present
+                <div class="logo-row"><a class="org-logo" href="https://www.juami.org" target="_blank" rel="noopener noreferrer" aria-label="JUAMI website"><img src="assets/logos/juami.png" alt="JUAMI logo" width="71" height="30"></a></div>
+              </div>
               <div>
                 <h3>Co-founder</h3>
                 <p class="org">JUAMI Charz Characterization Network <span>International</span></p>
@@ -286,6 +292,77 @@
           </table></div>
         </figure>
       </article>
+      <figure class="packing" aria-labelledby="packing-title">
+        <figcaption>
+          <span id="packing-title" class="packing-title">How the molecules pack</span>
+          <span class="packing-sub">Proposed packing of T2(NDI–T2)<sub>1</sub>: molecules lock end-to-end along the <i>c</i>-axis, so each ~14&nbsp;Å repeat matches one molecule’s calculated end-to-end length.</span>
+        </figcaption>
+        <svg class="packing-art" viewBox="-52 26 764 284" role="img" aria-labelledby="packing-svg-title packing-svg-desc">
+          <title id="packing-svg-title">Animated schematic of end-to-end molecular packing</title>
+          <desc id="packing-svg-desc">Three T2(NDI–T2)1 molecules, each with a central naphthalene diimide core, bithiophene arms and branched alkyl side chains, slide in and lock end-to-end along the c-axis. Dashed lines mark repeat units of about 14 angstroms.</desc>
+          <defs>
+            <marker id="pk-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" style="fill:var(--pk-cell)"/></marker>
+            <g id="pk-thiophene">
+              <polygon points="0,-11 10.46,-3.4 6.47,8.9 -6.47,8.9 -10.46,-3.4" style="fill:var(--pk-th);stroke:var(--pk-th-line)" stroke-width="2" stroke-linejoin="round"/>
+              <circle cx="6.47" cy="8.9" r="3.4" style="fill:var(--pk-s)"/>
+            </g>
+            <g id="pk-mol">
+              <g fill="none" style="stroke:var(--pk-chain)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="100,107.5 100,95 108,88 102,76 110,66 104,54"/>
+                <polyline points="108,88 120,84 126,74 138,70"/>
+                <polyline points="100,192.5 100,205 92,212 98,224 90,234 96,246"/>
+                <polyline points="92,212 80,216 74,226 62,230"/>
+              </g>
+              <g style="stroke:var(--pk-th-line)" stroke-width="2.6" stroke-linecap="round">
+                <polyline fill="none" points="129.44,141.5 154,134 192,124"/>
+                <polyline fill="none" points="70.56,158.5 46,166 8,176"/>
+              </g>
+              <g style="fill:var(--pk-ndi);stroke:var(--pk-ndi-line)" stroke-width="2.2" stroke-linejoin="round">
+                <polygon points="100,107.5 114.72,116 114.72,133 100,141.5 85.28,133 85.28,116"/>
+                <polygon points="100,158.5 114.72,167 114.72,184 100,192.5 85.28,184 85.28,167"/>
+                <polygon points="85.28,133 100,141.5 100,158.5 85.28,167 70.56,158.5 70.56,141.5"/>
+                <polygon points="114.72,133 129.44,141.5 129.44,158.5 114.72,167 100,158.5 100,141.5"/>
+              </g>
+              <g style="stroke:var(--pk-o)" stroke-width="2.4" stroke-linecap="round">
+                <path d="M114.72 116 125 110M85.28 116 75 110M114.72 184 125 190M85.28 184 75 190"/>
+              </g>
+              <g style="fill:var(--pk-o)"><circle cx="127" cy="109" r="4.2"/><circle cx="73" cy="109" r="4.2"/><circle cx="127" cy="191" r="4.2"/><circle cx="73" cy="191" r="4.2"/></g>
+              <g style="fill:var(--pk-n)"><circle cx="100" cy="107.5" r="4.6"/><circle cx="100" cy="192.5" r="4.6"/></g>
+              <use href="#pk-thiophene" x="154" y="134"/>
+              <use href="#pk-thiophene" x="192" y="124"/>
+              <use href="#pk-thiophene" x="46" y="166"/>
+              <use href="#pk-thiophene" x="8" y="176"/>
+            </g>
+          </defs>
+          <g class="pk-cell" fill="none" style="stroke:var(--pk-cell)">
+            <polygon points="64,258 664,258 676,40 76,40" stroke-width="2.2"/>
+            <path d="M264 258 276 40M464 258 476 40" stroke-width="1.8" stroke-dasharray="7 6"/>
+          </g>
+          <g transform="translate(70 0)"><g class="pk-m pk-m1"><use href="#pk-mol"/></g></g>
+          <g transform="translate(270 0)"><g class="pk-m pk-m2"><use href="#pk-mol"/></g></g>
+          <g transform="translate(470 0)"><g class="pk-m pk-m3"><use href="#pk-mol"/></g></g>
+          <g class="pk-cell pk-dims">
+            <path d="M72 282H268M272 282H468M472 282H668" fill="none" style="stroke:var(--pk-cell)" stroke-width="1.6" marker-start="url(#pk-arrow)" marker-end="url(#pk-arrow)"/>
+            <g class="pk-label"><rect x="146" y="271" width="48" height="22" rx="4"/><text x="170" y="287">14 Å</text></g>
+            <g class="pk-label"><rect x="346" y="271" width="48" height="22" rx="4"/><text x="370" y="287">14 Å</text></g>
+            <g class="pk-label"><rect x="546" y="271" width="48" height="22" rx="4"/><text x="570" y="287">14 Å</text></g>
+          </g>
+          <g class="pk-axes" fill="none" style="stroke:var(--pk-cell)" stroke-width="2" marker-end="url(#pk-arrow)">
+            <path d="M-22 272V206"/><path d="M-22 272H30"/>
+          </g>
+          <text class="pk-axis-label" x="-38" y="236"><tspan font-style="italic">a</tspan></text>
+          <text class="pk-axis-label" x="2" y="296"><tspan font-style="italic">c</tspan></text>
+        </svg>
+        <ul class="packing-legend" aria-label="Legend">
+          <li><span class="sw sw-ndi" aria-hidden="true"></span>NDI core</li>
+          <li><span class="sw sw-th" aria-hidden="true"></span>Bithiophene (T2)</li>
+          <li><span class="sw sw-chain" aria-hidden="true"></span>Branched alkyl side chains</li>
+          <li><span class="sw sw-o" aria-hidden="true"></span>Oxygen</li>
+          <li><span class="sw sw-n" aria-hidden="true"></span>Nitrogen</li>
+          <li><span class="sw sw-s" aria-hidden="true"></span>Sulfur</li>
+        </ul>
+        <p class="packing-credit">Own schematic, redrawn from Figure 4 of Aragaw <i>et al.</i>, <i>Chemistry of Materials</i> (2026).</p>
+      </figure>
       <div class="other-papers">
         <article>
           <div>

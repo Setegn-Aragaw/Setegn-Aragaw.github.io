@@ -542,3 +542,45 @@ footer .wrap { justify-content: space-between; padding-block: 1.45rem; border-to
 .org-logo:hover, .org-logo:focus-visible { border-color: var(--blue); box-shadow: 0 4px 14px var(--shadow); transform: translateY(-1px); }
 .degrees .org-logo { margin-bottom: 1rem; }
 @media (prefers-reduced-motion: reduce) { .org-logo { transition: none; } .org-logo:hover { transform: none; } }
+
+/* Animated molecular packing schematic */
+.packing {
+  --pk-ndi: #d6e4ff; --pk-ndi-line: #134fe5;
+  --pk-th: #ffe6ad; --pk-th-line: #c88a00; --pk-s: #e0a400;
+  --pk-o: #e5484d; --pk-n: #103eb4; --pk-chain: #8191a8; --pk-cell: #243c5b;
+  margin: 0 0 2.8rem; border: 1px solid var(--rule); background: var(--card);
+  border-radius: .85rem; padding: 1.55rem 1.8rem 1.2rem;
+}
+:root[data-theme="dark"] .packing {
+  --pk-ndi: #1d3a73; --pk-ndi-line: #83b4ff;
+  --pk-th: #4a3a12; --pk-th-line: #f2c14e; --pk-s: #ffd166;
+  --pk-o: #ff7b7f; --pk-n: #b5d2ff; --pk-chain: #8ea3c2; --pk-cell: #d3e3f9;
+}
+.packing figcaption { display: grid; gap: .35rem; }
+.packing-title { font-size: 1.13rem; font-weight: 700; letter-spacing: -.015em; }
+.packing-sub { color: var(--muted); line-height: 1.55; max-width: 52rem; }
+.packing-art { display: block; width: 100%; height: auto; margin-top: 1rem; overflow: visible; }
+.packing-art text { font-family: inherit; font-size: 15px; font-weight: 700; text-anchor: middle; fill: var(--pk-cell); }
+.packing-art .pk-axis-label { font-size: 18px; }
+.packing-art .pk-label rect { fill: var(--card); }
+.packing-legend { display: flex; flex-wrap: wrap; gap: .45rem 1.3rem; list-style: none; padding: 0; margin: .9rem 0 0; color: var(--muted); font-size: .93rem; }
+.packing-legend li { display: inline-flex; align-items: center; gap: .45rem; }
+.packing-legend .sw { width: .95rem; height: .95rem; border-radius: .2rem; display: inline-block; }
+.sw-ndi { background: var(--pk-ndi); border: 2px solid var(--pk-ndi-line); }
+.sw-th { background: var(--pk-th); border: 2px solid var(--pk-th-line); }
+.sw-chain { height: .25rem !important; background: var(--pk-chain); }
+.sw-o, .sw-n, .sw-s { border-radius: 50% !important; }
+.sw-o { background: var(--pk-o); } .sw-n { background: var(--pk-n); } .sw-s { background: var(--pk-s); }
+.packing-credit { color: var(--muted); font-size: .85rem; margin-top: .6rem; }
+
+.pk-m1 { animation: pk-m1 10s ease-in-out infinite; }
+.pk-m2 { animation: pk-m2 10s ease-in-out infinite; }
+.pk-m3 { animation: pk-m3 10s ease-in-out infinite; }
+.pk-cell { animation: pk-cell 10s ease-in-out infinite; }
+.packing:hover .pk-m, .packing:hover .pk-cell { animation-play-state: paused; }
+@keyframes pk-m1 { 0% { transform: translateX(170px); opacity: 0; } 10%, 88% { transform: none; opacity: 1; } 96%, 100% { transform: none; opacity: 0; } }
+@keyframes pk-m2 { 0%, 8% { transform: translateX(170px); opacity: 0; } 18%, 88% { transform: none; opacity: 1; } 96%, 100% { transform: none; opacity: 0; } }
+@keyframes pk-m3 { 0%, 16% { transform: translateX(170px); opacity: 0; } 26%, 88% { transform: none; opacity: 1; } 96%, 100% { transform: none; opacity: 0; } }
+@keyframes pk-cell { 0%, 30% { opacity: 0; } 38%, 88% { opacity: 1; } 96%, 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .pk-m, .pk-cell { animation: none; } }
+@media (max-width: 40rem) { .packing { padding: 1.1rem 1rem 1rem; } .packing-legend { font-size: .88rem; } }
