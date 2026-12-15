@@ -162,7 +162,8 @@ h1 { font-size: clamp(2.68rem,5.09vw,4.46rem); font-weight: 700; letter-spacing:
 .facts li { display: flex; gap: .46rem; align-items: center; line-height: 1.4; }
 .facts .icon { color: var(--blue); }
 .facts li + li::before { content: ''; display: block; height: 1.02rem; width: 1px; background: var(--line); margin-right: .54rem; }
-.actions { display: flex; gap: .9rem; align-items: center; margin-top: 2.1rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .9rem; align-items: center; margin-top: 2.1rem; }
+.profile + .profile { margin-top: .85rem; }
 .primary { background: var(--action); color: white; box-shadow: 0 4px 12px #134ee51c; }
 .primary:hover { background: var(--action-hover); box-shadow: 0 5px 16px #134ee539; }
 .secondary { background: var(--surface); border-color: var(--line); }
@@ -591,4 +592,10 @@ footer .wrap { justify-content: space-between; padding-block: 1.45rem; border-to
   .hero-inner .portrait { width: clamp(12.5rem,57vw,16.75rem); }
   .hero-packing { grid-column: auto; margin-top: 0; }
   .packing { padding: .6rem; }
+}
+
+/* Three hero buttons (Résumé, LinkedIn, Google Scholar) on one row beside the headshot */
+@media (min-width: 64.01rem) {
+  .hero .actions { gap: .55rem; flex-wrap: nowrap; }
+  .hero .actions .button { padding-inline: .8rem; font-size: .92rem; gap: .45rem; min-height: 2.95rem; white-space: nowrap; }
 }
